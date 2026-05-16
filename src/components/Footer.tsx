@@ -21,26 +21,26 @@ export function Footer() {
             <h4>{t.footer.follow}</h4>
             <div className={styles.social}>
               <a
-                href="https://github.com/mariocdev"
+                href="https://github.com/mariocsan"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 GitHub
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/mariocsan/"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 LinkedIn
               </a>
-              <a
+              {/* <a
                 href="https://twitter.com"
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 Twitter
-              </a>
+              </a> */}
             </div>
           </div>
         </div>
