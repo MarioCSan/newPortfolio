@@ -5,6 +5,13 @@ export function ExperienceSection() {
   const t = useTranslation()
   const jobs = t.cv.jobs
 
+  const parseDescription = (description: string) => {
+    return description
+      .split('-')
+      .map((item) => item.trim())
+      .filter((item) => item.length > 0)
+  }
+
   return (
     <section id="experience" className={`section ${styles.experience}`}>
       <div className="container">
@@ -19,7 +26,11 @@ export function ExperienceSection() {
                 <h3>{job.title}</h3>
                 <p className={styles.company}>{job.company}</p>
                 <span className={styles.period}>{job.period}</span>
-                <p className={styles.description}>{job.description}</p>
+                <ul className={styles.description}>
+                  {parseDescription(job.description).map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           ))}

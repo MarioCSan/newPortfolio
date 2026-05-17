@@ -77,28 +77,37 @@ export const translations = {
         devops: 'DevOps & Herramientas'
       },
       jobs: [
-        {
-          title: 'Senior Backend developer',
+                {
+          title: 'Senior Backend Engineer',
           company: 'CEF.-UDIMA',
-          period: 'Enero 2026 - Present',
-          description: 'Led development of microservices architecture handling 10M+ daily requests. Optimized database queries reducing latency by 60%. Mentored 5 junior engineers.'
+          period: 'January 2026 - Present',
+          description: "- Liderazgo técnico de un equipo en la migración de un aplicativo hacia una arquitectura limpia y microservicios, soportando más de 10M de peticiones diarias.\
+                        - Optimización de consultas en bases de datos que redujo la latencia en un 60% y aplicación de principios SOLID para eliminar deuda técnica.\
+                        - Diseño de Pipelines CI/CD para despliegue continuo y mentoría de 5 ingenieros junior en buenas prácticas y SCRUM."
         },
         {
-          title: 'Junior backend developer',
-          company: 'Viajes El corte Inglés',
-          period: 'Marzo 2024 - Diciembre 2025',
-          description: 'Built distributed payment processing system in .NET. Implemented Azure DevOps CI/CD pipelines. Achieved 99.99% uptime SLA.'
+          title: 'Junior Backend Engineer',
+          company: 'El corte Inglés Travel Group',
+          period: 'March 2024 - December 2025',
+          description: "- Desarrollo de un sistema distribuido de procesamiento de pagos y evolutivos utilizando ASP.NET Core, Visual Basic y JavaScript.\
+                        - Implementación de pipelines en Azure DevOps (CI/CD) y diseño de pruebas automatizadas, garantizando un SLA del 99.99% de uptime.\
+                        - Comunicación directa con áreas de negocio para traducir necesidades en funcionalidades y resolución de incidencias complejas."
         },
         {
-          title: 'Junior Developer',
+          title: 'Junior .NET and SQL Server Developer',
           company: 'Pepper Asset Services',
-          period: 'Febrero 2022 - Febrero 2024',
-          description: 'Developed REST APIs in ASP.NET Core. Created real-time dashboards with React. Implemented automated testing suite.'
-        }, {
-          title: 'Junior Fullstack Developer',
+          period: 'February 2022 - February 2024',
+          description: "- Desarrollo de APIs REST en ASP.NET Core y resolución de incidencias críticas optimizando procedimientos en SQL Server.\
+                        - Creación de cuadros de mando en tiempo real utilizando React.\
+                        - Comunicación del estado de evolutivos e incidencias a stakeholders de negocio."
+        },
+        {
+          title: 'Junior FullStack Developer',
           company: 'Quality Compusoft',
-          period: 'Julio 2021 - Diciembre 2021',
-          description: 'Developed REST APIs in ASP.NET Core. Created real-time dashboards with React. Implemented automated testing suite.'
+          period: 'July 2021 -  January 2022',
+          description: "- Diseño y desarrollo de APIs en .NET Core bajo una arquitectura orientada a microservicios.\
+                        - Creación de componentes dinámicos en Angular integrados con servicios REST.\
+                        - Modelado y adaptación de tablas de bases de datos según los nuevos requisitos del negocio."
         }
       ]
     },
@@ -252,24 +261,38 @@ export const translations = {
         devops: 'DevOps & Tools'
       },
       jobs: [
-        {
-          title: 'Senior Backend Engineer',
-          company: 'Tech Innovation Labs',
-          period: '2022 - Present',
-          description: 'Led development of microservices architecture handling 10M+ daily requests. Optimized database queries reducing latency by 60%. Mentored 5 junior engineers.'
-        },
-        {
-          title: 'Full Stack Engineer',
-          company: 'CloudScale Systems',
-          period: '2020 - 2022',
-          description: 'Built distributed payment processing system in .NET. Implemented Azure DevOps CI/CD pipelines. Achieved 99.99% uptime SLA.'
-        },
-        {
-          title: 'Junior Developer',
-          company: 'StartupXYZ',
-          period: '2018 - 2020',
-          description: 'Developed REST APIs in ASP.NET Core. Created real-time dashboards with React. Implemented automated testing suite.'
-        }
+       {
+    title: 'Senior Backend Engineer',
+    company: 'CEF.-UDIMA',
+    period: 'January 2026 - Present',
+    description: `- Technical leadership of a team migrating an application to clean architecture and microservices, handling over 10M daily requests.
+                  - Optimized database queries, reducing latency by 60%, and applied SOLID principles to eliminate technical debt.
+                  - Designed CI/CD pipelines for continuous deployment and mentored 5 junior engineers in best practices and SCRUM.`
+  },
+  {
+    title: 'Junior Backend Engineer',
+    company: 'El corte Inglés Travel Group',
+    period: 'March 2024 - December 2025',
+    description: `- Developed a distributed payment processing system and legacy/evolutionary applications using ASP.NET Core, Visual Basic, and JavaScript.
+                  - Implemented Azure DevOps CI/CD pipelines and designed automated tests, guaranteeing a 99.99% uptime SLA.
+                  - Communicated directly with business areas to translate needs into features and resolved complex incidents.`
+  },
+  {
+    title: 'Junior .NET and SQL Server Developer',
+    company: 'Pepper Asset Services',
+    period: 'February 2022 - February 2024',
+    description: `- Developed REST APIs in ASP.NET Core and resolved critical incidents by optimizing SQL Server procedures.
+                  - Created real-time dashboards using React.
+                  - Communicated project status and incident updates to business stakeholders.`
+  },
+  {
+    title: 'Junior FullStack Developer',
+    company: 'Quality Compusoft',
+    period: 'July 2021 -  January 2022',
+    description: `- Designed and developed APIs in .NET Core under a microservices-oriented architecture.
+                  - Created dynamic Angular components integrated with REST services.
+                  - Modeled and adapted database tables according to new business requirements.`
+  }
       ]
     },
     projectsData: {
