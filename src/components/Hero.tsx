@@ -28,7 +28,7 @@ export function Hero() {
         <div className={styles.highlight}>
           <div className={styles.card}>
             <div className={styles.stat}>
-              <span className={styles.value}>4+</span>
+              <span className={styles.value}>5+</span>
               <span className={styles.label}>{t.hero.yearsExp}</span>
             </div>
           </div>
