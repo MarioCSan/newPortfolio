@@ -87,10 +87,9 @@ export const translations = {
         },
         {
           title: 'Junior Backend Engineer',
-          company: 'El corte Inglés Travel Group',
+          company: 'El Corte Inglés Travel Group',
           period: 'March 2024 - December 2025',
-          description: "- Desarrollo de un sistema distribuido de procesamiento de pagos y evolutivos utilizando ASP.NET Core, Visual Basic y JavaScript.\
-                        - Implementación de pipelines en Azure DevOps (CI/CD) y diseño de pruebas automatizadas, garantizando un SLA del 99.99% de uptime.\
+          description: "- Desarrollo y mantenimiento de evolutivos utilizando ASP.NET Core, Visual Basic y JavaScript.\
                         - Comunicación directa con áreas de negocio para traducir necesidades en funcionalidades y resolución de incidencias complejas."
         },
         {
@@ -271,7 +270,7 @@ export const translations = {
   },
   {
     title: 'Junior Backend Engineer',
-    company: 'El corte Inglés Travel Group',
+    company: 'El Corte Inglés Travel Group',
     period: 'March 2024 - December 2025',
     description: `- Developed a distributed payment processing system and legacy/evolutionary applications using ASP.NET Core, Visual Basic, and JavaScript.
                   - Implemented Azure DevOps CI/CD pipelines and designed automated tests, guaranteeing a 99.99% uptime SLA.

@@ -51,7 +51,7 @@ export const cv: CVData = {
     },
     {
       title: 'Junior backend developer',
-      company: 'Viajes El corte Ingles Travel Group',
+      company: 'Viajes El Corte Ingles Travel Group',
       period: '2023 - 2025',
       description: 'Built distributed payment processing system in .NET. Implemented Azure DevOps CI/CD pipelines. Achieved 99.99% uptime SLA.'
     },
