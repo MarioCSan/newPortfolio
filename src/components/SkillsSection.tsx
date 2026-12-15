@@ -11,6 +11,7 @@ export function SkillsSection() {
       'Databases': t.cv.skills.databases,
       'Frontend': t.cv.skills.frontend,
       'DevOps & Tools': t.cv.skills.devops,
+      'AI-Assisted Development': t.cv.skills.aiDev,
     }
     return categoryMap[originalCategory] || originalCategory
   }

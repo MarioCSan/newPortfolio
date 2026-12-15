@@ -16,11 +16,17 @@ html[data-theme="dark"] .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 1.5rem;
   padding: 1.5rem 0;
   position: relative;
 }
 
+.logo {
+  flex-shrink: 0;
+}
+
 .logo h3 {
+  white-space: nowrap;
   font-size: 1.25rem;
   font-weight: 700;
   margin: 0;
@@ -28,11 +34,12 @@ html[data-theme="dark"] .header {
 
 .nav {
   display: flex;
-  gap: 2.5rem;
+  gap: clamp(1rem, 2vw, 2.5rem);
   align-items: center;
 }
 
 .navLink {
+  white-space: nowrap;
   font-size: 0.95rem;
   color: var(--text-secondary);
   font-weight: 500;
@@ -77,9 +84,15 @@ html[data-theme="dark"] .header {
   color: var(--primary);
 }
 
-@media (max-width: 768px) {
+/* 7 links + name + toggles need ~1000px; below that use the burger menu */
+@media (max-width: 1024px) {
   .nav {
     display: none;
+  }
+
+  /* Keep the name on the left and toggles + burger together on the right */
+  .logo {
+    margin-right: auto;
   }
 
   .mobileToggle {

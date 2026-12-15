@@ -9,7 +9,7 @@ export function Hero() {
       <div className="container">
         <div className={styles.content}>
           <h1>{t.hero.headline}</h1>
-          <p className={styles.subtitle}>{t.cv.bio}</p>
+          <p className={styles.subtitle}>{t.hero.subtitle}</p>
           <div className={styles.cta}>
             <a href="mailto:canalessanchezmario@gmail.com" className="btn">
               {t.hero.cta}
@@ -34,14 +34,14 @@ export function Hero() {
           </div>
           <div className={styles.card}>
             <div className={styles.stat}>
-              <span className={styles.value}>30+</span>
-              <span className={styles.label}>{t.hero.projectsBuilt}</span>
+              <span className={styles.value}>10M+</span>
+              <span className={styles.label}>{t.hero.dailyRequests}</span>
             </div>
           </div>
           <div className={styles.card}>
             <div className={styles.stat}>
-              <span className={styles.value}>99.99%</span>
-              <span className={styles.label}>{t.hero.uptime}</span>
+              <span className={styles.value}>−60%</span>
+              <span className={styles.label}>{t.hero.latencyCut}</span>
             </div>
           </div>
         </div>

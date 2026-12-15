@@ -12,32 +12,36 @@ export const translations = {
       contact: 'Contacto'
     },
     hero: {
-      headline: 'Construyendo backends robustos con .NET y Azure.',
-      cta: 'Contactame',
-      github: 'GitHub →',
-      yearsExp: 'Años de Experiencia',
-      projectsBuilt: 'Proyectos Construidos',
-      uptime: 'Uptime Promedio'
+      headline: "Construyo productos de punta a punta.",
+      subtitle: "Product Engineer con base backend en .NET y Azure. Uso agentes de IA para pasar de una idea a un producto en producción, y mido si funciona.",
+      cta: "Contáctame",
+      github: "GitHub →",
+      yearsExp: "Años construyendo software",
+      dailyRequests: "Peticiones diarias en producción",
+      latencyCut: "Latencia tras optimizar consultas"
     },
     about: {
-      title: 'Sobre mí',
-      subtitle: 'Desarrollador Backend & Cloud',
-      values: 'Valores Clave',
-      bio: 'Empecé mi carrera como desarrollador junior con curiosidad por entender cómo funcionaba todo. Con el tiempo, esa curiosidad se convirtió en experiencia trabajando en sistemas que procesan miles de transacciones diarias, evolucionando arquitecturas monolíticas hacia microservicios y resolviendo problemas complejos en producción. \n\n Lo que más me interesa del backend es diseñar sistemas que sigan funcionando cuando hay carga, fallos o requisitos cambiantes. Disfruto especialmente investigando problemas difíciles de reproducir, optimizando rendimiento y tomando decisiones arquitectónicas con impacto real en el negocio.\n\nTrabajo principalmente con .NET y Azure. Más allá de las tecnologías, me interesa entender los trade-offs detrás de cada decisión: consistencia vs disponibilidad, latencia vs throughput o complejidad operativa vs valor de negocio. Muchas veces, los problemas de escalabilidad no vienen del código, sino de decisiones arquitectónicas tomadas mucho antes.',
-      scalability: 'Performance',
-      scalabilityDesc: 'No me conformo con "funciona". Mido, perfilo y optimizo. Cada millisegundo es dinero.',
-      performance: 'Arquitectura que Escala',
-      performanceDesc: 'Desde 1K hasta 1M usuarios sin reescribir. Sistemas que crecen sin romper.',
-      reliability: '99.99% Uptime es el Mínimo',
-      reliabilityDesc: 'Redundancia, circuit breakers, graceful degradation.',
-      code: 'Código limpio, clave para la mantenibilidan',
-      codeDesc: 'Escribo para la persona que mantiene esto en 3 años (probablemente yo).'
+      title: "Sobre mí",
+      subtitle: "Product Engineer · Backend .NET & Azure",
+      bio: "Empecé como desarrollador backend con curiosidad por entender cómo funcionaba todo. Con los años he aprendido que el código es solo la mitad del trabajo: la otra mitad es entender qué problema resolvemos y para quién.\n\nHe trabajado codo con codo con áreas de negocio para convertir sus necesidades en funcionalidades, he construido cuadros de mando para que los equipos decidan con datos y he diseñado buscadores y APIs que usan equipos de negocio cada día. Me gusta llevar una idea de principio a fin: entender al usuario, prototipar, ponerlo en producción y comprobar si de verdad ha servido.\n\nMi base es el backend con .NET y Azure, y eso me da algo que muchos perfiles de producto no tienen: saber qué decisiones técnicas permiten crecer sin reescribir. Además, trabajo a diario con agentes de IA como Claude Code y Codex: con ellos genero prototipos y aplicaciones en días, dedico menos tiempo a teclear y más a decidir qué merece la pena construir y a revisar que lo construido sea sólido.",
+      howIWork: "Cómo trabajo",
+      steps: [
+        { title: "Entender el problema", description: "Antes de escribir código hablo con quien lo va a usar. Una buena pregunta ahorra semanas de desarrollo." },
+        { title: "Prototipar con agentes de IA", description: "Con Claude Code o Codex llevo una idea a un prototipo funcional en días, no en meses. Valido con usuarios antes de invertir en la versión definitiva." },
+        { title: "Construir para que aguante", description: "Cuando algo funciona, lo hago sólido: APIs limpias, datos bien modelados y una arquitectura que crece sin reescribirse." },
+        { title: "Medir e iterar", description: "Lanzar no es el final. Miro cómo se usa, aprendo qué funciona y ajusto." }
+      ]
     },
     projects: {
       title: 'Trabajo Destacado',
       subtitle: 'Selección de sistemas y arquitecturas construidas con tecnologías modernas.',
       featured: 'Destacado',
       viewGithub: 'Ver en GitHub →',
+      problem: "Problema",
+      solution: "Qué construí",
+      result: "Resultado",
+      privateRepo: 'Repositorio privado',
+      viewPublicPart: 'Ver worker de ingesta en GitHub →',
       more: 'Más Proyectos'
     },
     corporate: {
@@ -74,13 +78,20 @@ export const translations = {
         backendCloud: 'Backend & Cloud',
         databases: 'Bases de Datos',
         frontend: 'Frontend',
-        devops: 'DevOps & Herramientas'
+        devops: 'DevOps & Herramientas',
+        aiDev: 'Desarrollo con IA'
       },
       jobs: [
-                {
+        {
+          title: 'Senior Backend Engineer',
+          company: 'Flowww',
+          period: 'Septiembre 2026 - Diciembre 2026',
+          description: "- Incorporación a toda la plataforma a través de la resolución de bugs en los distintos proyectos e infraestructura de la compañía, para conocer el producto de punta a punta.\n- Uso de Claude Code para localizar la causa de los errores y preparar las correcciones, con revisión manual de cada cambio antes de integrarlo para evitar regresiones.\n- Un segundo agente de IA analizando el resto de la infraestructura para detectar otros posibles fallos relacionados con cada corrección."
+        },
+        {
           title: 'Senior Backend Engineer',
           company: 'CEF.-UDIMA',
-          period: 'January 2026 - Present',
+          period: 'Enero 2026 - Septiembre 2026',
           description: "- Liderazgo técnico de un equipo en la migración de un aplicativo hacia una arquitectura limpia y microservicios, soportando más de 10M de peticiones diarias.\
                         - Optimización de consultas en bases de datos que redujo la latencia en un 60% y aplicación de principios SOLID para eliminar deuda técnica.\
                         - Diseño de Pipelines CI/CD para despliegue continuo y mentoría de 5 ingenieros junior en buenas prácticas y SCRUM."
@@ -88,14 +99,14 @@ export const translations = {
         {
           title: 'Junior Backend Engineer',
           company: 'El Corte Inglés Travel Group',
-          period: 'March 2024 - December 2025',
+          period: 'Marzo 2024 - Diciembre 2025',
           description: "- Desarrollo y mantenimiento de evolutivos utilizando ASP.NET Core, Visual Basic y JavaScript.\
                         - Comunicación directa con áreas de negocio para traducir necesidades en funcionalidades y resolución de incidencias complejas."
         },
         {
           title: 'Junior .NET and SQL Server Developer',
           company: 'Pepper Asset Services',
-          period: 'February 2022 - February 2024',
+          period: 'Febrero 2022 - Febrero 2024',
           description: "- Desarrollo de APIs REST en ASP.NET Core y resolución de incidencias críticas optimizando procedimientos en SQL Server.\
                         - Creación de cuadros de mando en tiempo real utilizando React.\
                         - Comunicación del estado de evolutivos e incidencias a stakeholders de negocio."
@@ -103,7 +114,7 @@ export const translations = {
         {
           title: 'Junior FullStack Developer',
           company: 'Quality Compusoft',
-          period: 'July 2021 -  January 2022',
+          period: 'Julio 2021 - Enero 2022',
           description: "- Diseño y desarrollo de APIs en .NET Core bajo una arquitectura orientada a microservicios.\
                         - Creación de componentes dinámicos en Angular integrados con servicios REST.\
                         - Modelado y adaptación de tablas de bases de datos según los nuevos requisitos del negocio."
@@ -111,42 +122,32 @@ export const translations = {
       ]
     },
     projectsData: {
-
       'analytics-platform': {
-        title: 'Plataforma de Análisis en Tiempo Real',
-        description: 'Motor de análisis de streaming para telemetría de producto. Ingesta 4000+ eventos diarios, proporciona latencia de query sub-segundo. Construido con RabbitMQ, .NET, React, Postgresql y workers escritos en python.'
+        title: "Plataforma de Trading en Mercados de Predicción",
+        description: "Sistema event-driven de trading en mercados de predicción: modelos que generan señales, dimensionado con criterio de Kelly y trazabilidad de cada operación hasta su PnL. Construido con .NET, Python, RabbitMQ, PostgreSQL y React. El código de la plataforma es privado; el worker de ingesta es público.",
+        caseStudy: {
+          problem: "En un mercado de predicción el precio se mueve rápido y una oportunidad solo vale si se detecta, se dimensiona y se ejecuta antes de que desaparezca. Además, sin un registro completo de cada decisión es imposible saber qué estrategia funciona de verdad.",
+          solution: "Un sistema event-driven: modelos que generan señales con su probabilidad estimada, edge y confianza; tamaño de posición calculado con el criterio de Kelly y salidas con stop-loss y take-profit; señales y posiciones publicadas en RabbitMQ y consumidas por workers en Python con reintentos y backoff exponencial que las guardan en PostgreSQL; backend en .NET y un panel en React para revisar señales, posiciones y resultados.",
+          result: "Más de 4000 eventos diarios con consultas por debajo de 500 ms y un 90 % de compresión de datos. Cada operación queda trazada de principio a fin, del precio de mercado y el edge estimado a la orden y el PnL realizado, para evaluar con datos reales qué modelos funcionan."
+        }
       },
       'Video-Travel-Manager': {
         title: 'Video Travel Manager',
-        description: 'Una aplicación privada de tipo YouTube, autohospedada, para tus vídeos. Funciona totalmente sin conexión dentro de tu red doméstica y cuenta con una interfaz atractiva y adaptativa. Todavía no me siento lo suficientemente seguro.'
+        description: 'Una aplicación privada de tipo YouTube, autohospedada, para tus vídeos. Funciona totalmente sin conexión dentro de tu red doméstica y cuenta con una interfaz atractiva y adaptativa.',
+        caseStudy: {
+          problem: "Los vídeos de viaje acaban repartidos en carpetas y discos: difíciles de encontrar y de ver con comodidad. Y subirlos a una plataforma externa supone renunciar a la privacidad.",
+          solution: "Una aplicación autohospedada tipo YouTube: API en ASP.NET Core 8 con EF Core y SQLite, frontend en React + Vite, y todo dockerizado para arrancar con un solo docker compose up. Importa carpetas enteras de forma recursiva, evita duplicados y genera miniaturas automáticamente.",
+          result: "Funciona totalmente sin conexión en la red de casa, en escritorio, tablet y móvil: búsqueda por texto y categorías, reproducción con saltos rápidos en archivos grandes (HTTP range requests) y estadísticas de lo más visto."
+        }
       },
-      'payment-processor': {
-        title: 'Procesador de Pagos en Tiempo Real',
-        description: 'Sistema de procesamiento de pagos event-driven manejando millones de transacciones diarias. Construido con Azure Service Bus, CosmosDB y ASP.NET Core. Deployments sin downtime con estrategia blue-green.'
-      },
-      'api-gateway': {
-        title: 'API Gateway con Service-Mesh',
-        description: 'API gateway personalizado con rate limiting, circuit breakers y enrutamiento de requests integrados. Maneja 50K conexiones concurrentes. Características de transformación de request/response y caching.'
-      },
-      'monitoring-system': {
-        title: 'Sistema de Monitoreo Distribuido',
-        description: 'Plataforma de observabilidad para microservicios. Recolecta métricas, logs y traces con overhead mínimo. Dashboards personalizados para análisis de performance y alerting.'
-      },
-      'database-sharding': {
-        title: 'Sharding Inteligente de Base de Datos',
-        description: 'Estrategia de sharding automático para SQL Server. Distribuye datos entre clusters manteniendo consistencia transaccional. Reduce latencia de queries un 70%.'
-      },
-      // 'corp-migration': {
-      //   title: 'Migración Enterprise a Cloud',
-      //   description: 'Lideré migración de aplicación monolítica legacy a Azure cloud. Implementé arquitectura de microservicios, containerización con Docker y orquestación Kubernetes. Reduje costos de infraestructura un 40% mejorando performance.'
-      // },
-      // 'corp-mlops': {
-      //   title: 'Plataforma MLOps',
-      //   description: 'Construí plataforma MLOps completa para equipo de data science. Automaticé pipelines de entrenamiento, validación y despliegue de modelos. Integración con Azure ML Services para inferencia y monitoreo en producción.'
-      // },
       'gestion-fundae': {
         title: 'Gestión Fundae',
-        description: 'Desarrollé la API para la gestión de expedientes de cursos subvencionados por el Estado. Implemnte un buscador de cursos que permite filtrar más de 1500 cursos en menos de 0,5 segundos. También implemente la generación de expedientes y el envio por correo. Aplique los principios SOLID para garantizar la estabilidad de los módulos nuevos.'
+        description: 'Desarrollé la API para la gestión de expedientes de cursos subvencionados por el Estado. Implementé un buscador de cursos que permite filtrar más de 1500 cursos en menos de 0,5 segundos. También implementé la generación de expedientes y el envío por correo. Apliqué los principios SOLID para garantizar la estabilidad de los módulos nuevos.',
+        caseStudy: {
+          problem: "Gestionar expedientes de cursos subvencionados por el Estado: encontrar el curso adecuado entre más de 1500 y preparar y enviar la documentación de cada expediente.",
+          solution: "La API en ASP.NET Core que da soporte a la gestión: un buscador de cursos con filtros, la generación de expedientes y su envío por correo. Los módulos nuevos siguen principios SOLID para poder evolucionar sin romper lo existente.",
+          result: "Búsqueda entre más de 1500 cursos en menos de 0,5 segundos, y expedientes generados y enviados desde la propia aplicación."
+        }
       },
       metrics: {
         throughput: 'Throughput',
@@ -195,32 +196,36 @@ export const translations = {
       contact: 'Contact'
     },
     hero: {
-      headline: 'Logic is beautiful. Building robust backends with .NET and Azure.',
-      cta: 'Get in Touch',
-      github: 'GitHub →',
-      yearsExp: 'Years Experience',
-      projectsBuilt: 'Projects Built',
-      uptime: 'Uptime Average'
+      headline: "I build products end to end.",
+      subtitle: "Product Engineer with a backend foundation in .NET and Azure. I use AI agents to go from an idea to a product in production, and I measure whether it works.",
+      cta: "Get in Touch",
+      github: "GitHub →",
+      yearsExp: "Years building software",
+      dailyRequests: "Daily requests in production",
+      latencyCut: "Latency cut by query tuning"
     },
     about: {
-      title: 'About Me',
-      subtitle: 'Backend Engineer & Cloud Architect',
-      values: 'Core Values',
-      bio: 'I\'ve been building scalable, high-performance systems for 10+ years. My expertise spans .NET, Azure, and distributed architectures that handle millions of transactions daily.\n\nI believe in the principle that "logic is beautiful" — clean code, robust architecture, and measurable performance are not just technical requirements, they\'re an art form. I\'m passionate about solving complex problems through thoughtful system design and continuous optimization.\n\nCurrently, I focus on building cloud-native solutions, optimizing microservices architectures, and mentoring engineering teams. I\'ve led migrations of legacy systems to cloud platforms, architected real-time collaboration engines handling 100K+ concurrent users, and implemented monitoring solutions that provide observability at scale.',
-      scalability: 'Scalability First',
-      scalabilityDesc: 'Designing systems that grow with demand, from thousands to millions of users.',
-      performance: 'Performance Obsessed',
-      performanceDesc: 'Every millisecond matters. Profiling, optimization, and benchmarking are standard practice.',
-      reliability: 'Reliability & Uptime',
-      reliabilityDesc: 'Building systems that stay up. High availability and graceful degradation are non-negotiable.',
-      code: 'Clean Architecture',
-      codeDesc: 'Code that is readable, testable, and maintainable. Technical debt is design debt.'
+      title: "About Me",
+      subtitle: "Product Engineer · Backend .NET & Azure",
+      bio: "I started as a backend developer, curious to understand how everything worked. Over the years I've learned that code is only half the job: the other half is understanding which problem we're solving and for whom.\n\nI've worked side by side with business teams to turn their needs into features, built dashboards so teams can decide with data, and designed search engines and APIs that business teams use every day. I like taking an idea from start to finish: understanding the user, prototyping, shipping it to production and checking whether it actually helped.\n\nMy foundation is backend with .NET and Azure, which gives me something many product profiles lack: knowing which technical decisions let a product grow without a rewrite. I also work daily with AI agents such as Claude Code and Codex: with them I build prototypes and applications in days, spend less time typing and more time deciding what is worth building and checking that what gets built is solid.",
+      howIWork: "How I work",
+      steps: [
+        { title: "Understand the problem", description: "Before writing code, I talk to the people who will use it. A good question saves weeks of development." },
+        { title: "Prototype with AI agents", description: "With Claude Code or Codex I turn an idea into a working prototype in days, not months. I validate with users before investing in the final version." },
+        { title: "Build it to last", description: "Once something works, I make it solid: clean APIs, well-modelled data and an architecture that grows without a rewrite." },
+        { title: "Measure and iterate", description: "Shipping is not the end. I look at how it's used, learn what works and adjust." }
+      ]
     },
     projects: {
       title: 'Featured Work',
       subtitle: 'A selection of production systems and architectures built with modern technologies.',
       featured: 'Featured',
       viewGithub: 'View on GitHub →',
+      problem: "Problem",
+      solution: "What I built",
+      result: "Result",
+      privateRepo: 'Private repository',
+      viewPublicPart: 'View ingest worker on GitHub →',
       more: 'More Projects'
     },
     corporate: {
@@ -257,13 +262,20 @@ export const translations = {
         backendCloud: 'Backend & Cloud',
         databases: 'Databases',
         frontend: 'Frontend',
-        devops: 'DevOps & Tools'
+        devops: 'DevOps & Tools',
+        aiDev: 'AI-Assisted Development'
       },
       jobs: [
-       {
+  {
+    title: 'Senior Backend Engineer',
+    company: 'Flowww',
+    period: 'September 2026 - December 2026',
+    description: "- Ramped up across the whole platform by fixing bugs in the company's projects and infrastructure, learning the product end to end.\n- Used Claude Code to find the root cause of errors and prepare fixes, reviewing every change by hand before merging it to prevent regressions.\n- Ran a second AI agent across the rest of the infrastructure to catch other possible failures related to each fix."
+  },
+  {
     title: 'Senior Backend Engineer',
     company: 'CEF.-UDIMA',
-    period: 'January 2026 - Present',
+    period: 'January 2026 - September 2026',
     description: `- Technical leadership of a team migrating an application to clean architecture and microservices, handling over 10M daily requests.
                   - Optimized database queries, reducing latency by 60%, and applied SOLID principles to eliminate technical debt.
                   - Designed CI/CD pipelines for continuous deployment and mentored 5 junior engineers in best practices and SCRUM.`
@@ -272,9 +284,8 @@ export const translations = {
     title: 'Junior Backend Engineer',
     company: 'El Corte Inglés Travel Group',
     period: 'March 2024 - December 2025',
-    description: `- Developed a distributed payment processing system and legacy/evolutionary applications using ASP.NET Core, Visual Basic, and JavaScript.
-                  - Implemented Azure DevOps CI/CD pipelines and designed automated tests, guaranteeing a 99.99% uptime SLA.
-                  - Communicated directly with business areas to translate needs into features and resolved complex incidents.`
+    description: `- Developed and maintained application enhancements using ASP.NET Core, Visual Basic and JavaScript.
+                  - Worked directly with business areas to translate their needs into features and resolved complex incidents.`
   },
   {
     title: 'Junior .NET and SQL Server Developer',
@@ -287,7 +298,7 @@ export const translations = {
   {
     title: 'Junior FullStack Developer',
     company: 'Quality Compusoft',
-    period: 'July 2021 -  January 2022',
+    period: 'July 2021 - January 2022',
     description: `- Designed and developed APIs in .NET Core under a microservices-oriented architecture.
                   - Created dynamic Angular components integrated with REST services.
                   - Modeled and adapted database tables according to new business requirements.`
@@ -297,40 +308,31 @@ export const translations = {
     projectsData: {
 
       'analytics-platform': {
-        title: 'Real-Time Analytics Platform',
-        description: 'Streaming analytics engine for product telemetry. Ingests 1B+ events daily, provides sub-second query latency. Built with Kafka, ClickHouse, and .NET workers.'
+        title: "Prediction-Market Trading Platform",
+        description: "Event-driven trading system for prediction markets: models that generate signals, Kelly-criterion sizing and full traceability of every trade down to its PnL. Built with .NET, Python, RabbitMQ, PostgreSQL and React. The platform code is private; the ingest worker is public.",
+        caseStudy: {
+          problem: "In a prediction market prices move fast, and an opportunity is only worth something if it is spotted, sized and executed before it disappears. And without a complete record of every decision, there is no way to know which strategy actually works.",
+          solution: "An event-driven system: models that generate signals with their estimated probability, edge and confidence; position size computed with the Kelly criterion and exits with stop-loss and take-profit; signals and positions published to RabbitMQ and consumed by Python workers with retries and exponential backoff that store them in PostgreSQL; a .NET backend and a React dashboard to review signals, positions and results.",
+          result: "More than 4,000 events a day with queries under 500 ms and 90% data compression. Every trade is traced end to end, from market price and estimated edge to the order and realised PnL, so real data shows which models work."
+        }
       },
       'Video-Travel-Manager': {
         title: 'Video Travel Manager',
-        description: 'A self-hosted, private YouTube-like application for your videos. Run it entirely offline within your home network with a beautiful, responsive interface.'
+        description: 'A self-hosted, private YouTube-like application for your videos. Run it entirely offline within your home network with a beautiful, responsive interface.',
+        caseStudy: {
+          problem: "Travel videos end up scattered across folders and drives: hard to find and awkward to watch. Uploading them to an external platform means giving up privacy.",
+          solution: "A self-hosted, YouTube-like app: an ASP.NET Core 8 API with EF Core and SQLite, a React + Vite frontend, all dockerized to start with a single docker compose up. It imports whole folders recursively, skips duplicates and generates thumbnails automatically.",
+          result: "It runs fully offline on the home network, on desktop, tablet and mobile: text and category search, fast seeking in large files (HTTP range requests) and most-viewed statistics."
+        }
       },
-      'payment-processor': {
-        title: 'Real-Time Payment Processor',
-        description: 'Event-driven payment processing system handling millions of transactions daily. Built with Azure Service Bus, CosmosDB, and ASP.NET Core. Zero-downtime deployments with blue-green strategy.'
-      },
-      'api-gateway': {
-        title: 'Service-Mesh API Gateway',
-        description: 'Custom API gateway with built-in rate limiting, circuit breakers, and request routing. Handles 50K concurrent connections. Features request/response transformation and caching.'
-      },
-      'monitoring-system': {
-        title: 'Distributed Monitoring System',
-        description: 'Observability platform for microservices. Collects metrics, logs, and traces with minimal overhead. Custom dashboards for performance analysis and alerting.'
-      },
-      'database-sharding': {
-        title: 'Intelligent Database Sharding',
-        description: 'Automatic sharding strategy for SQL Server. Distributes data across clusters while maintaining transactional consistency. Reduces query latency by 70%.'
-      },
-      // 'corp-migration': {
-      //   title: 'Enterprise Cloud Migration',
-      //   description: 'Led migration of legacy monolithic application to Azure cloud. Implemented microservices architecture, containerization with Docker, and Kubernetes orchestration. Reduced infrastructure costs by 40% while improving performance.'
-      // },
-      // 'corp-mlops': {
-      //   title: 'MLOps Platform',
-      //   description: 'Built comprehensive MLOps platform for data science team. Automated model training, validation, and deployment pipelines. Integrated with Azure ML Services for production inference and monitoring.'
-      // },
       'gestion-fundae': {
         title: 'Gestión Fundae',
-        description: 'I developed the API for managing records of courses subsidised by the Spanish government. I implemented a course search engine that allows users to filter through more than 1,500 courses in under 0.5 seconds using various databases. I also implemented the generation of records and their dispatch by post. I applied the SOLID principles to ensure the stability of the new modules.'
+        description: 'I developed the API for managing records of courses subsidised by the Spanish government. I implemented a course search engine that allows users to filter through more than 1,500 courses in under 0.5 seconds using various databases. I also implemented the generation of records and their dispatch by post. I applied the SOLID principles to ensure the stability of the new modules.',
+        caseStudy: {
+          problem: "Managing case files for state-subsidised courses: finding the right course among more than 1,500 and preparing and sending the paperwork for each case.",
+          solution: "The ASP.NET Core API behind the process: a course search engine with filters, case-file generation and delivery by email. New modules follow SOLID principles so they can evolve without breaking what already works.",
+          result: "Search across more than 1,500 courses in under 0.5 seconds, with case files generated and sent from the application itself."
+        }
       },
       metrics: {
         throughput: 'Throughput',

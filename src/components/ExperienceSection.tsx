@@ -6,8 +6,9 @@ export function ExperienceSection() {
   const jobs = t.cv.jobs
 
   const parseDescription = (description: string) => {
+    // Bullets start with "- "; hyphens inside words (e.g. "real-time") are kept
     return description
-      .split('-')
+      .split(/(?:^|\s+)-\s+/)
       .map((item) => item.trim())
       .filter((item) => item.length > 0)
   }

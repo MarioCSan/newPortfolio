@@ -55,6 +55,30 @@
   color: var(--text-secondary);
 }
 
+/* Problem → What I built → Result */
+.caseStudy {
+  display: grid;
+  gap: 1.25rem;
+  margin: 0 0 1.5rem;
+}
+
+.caseStudy dt {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #0078D4;
+  margin-bottom: 0.35rem;
+}
+
+.caseStudy dd {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
 .metrics {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
@@ -95,6 +119,11 @@
   margin-top: auto;
   padding-top: 1.5rem;
   border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
 }
 
 .link {
@@ -107,6 +136,15 @@
 
 .link:hover {
   gap: 0.5rem;
+}
+
+.privateRepo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
 }
 
 @media (max-width: 768px) {

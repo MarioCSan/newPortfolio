@@ -26,31 +26,27 @@ export function AboutSection() {
             <p className={styles.title}>{t.about.subtitle}</p>
 
             <div className={styles.bio}>
-              {t.about.bio ? (
-                t.about.bio.split('\n\n').map((paragraph, idx) => (
-                  <p key={idx}>{paragraph.trim()}</p>
-                ))
-              ) : (
-                about.bio.split('\n\n').map((paragraph, idx) => (
-                  <p key={idx}>{paragraph.trim()}</p>
-                ))
-              )}
+              {t.about.bio.split('\n\n').map((paragraph, idx) => (
+                <p key={idx}>{paragraph.trim()}</p>
+              ))}
             </div>
 
-            {/* Core Values */}
+            {/* How I work */}
             <div className={styles.values}>
-              <h3>{t.about.values}</h3>
-              <div className={styles.valuesList}>
-                {about.coreValues.map((value) => (
-                  <div key={value.title} className={styles.valueItem}>
-                    <div className={styles.valueDot} />
+              <h3>{t.about.howIWork}</h3>
+              <ol className={styles.valuesList}>
+                {t.about.steps.map((step, idx) => (
+                  <li key={step.title} className={styles.valueItem}>
+                    <span className={styles.stepNumber} aria-hidden="true">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
                     <div>
-                      <h4>{value.title}</h4>
-                      <p>{value.description}</p>
+                      <h4>{step.title}</h4>
+                      <p>{step.description}</p>
                     </div>
-                  </div>
+                  </li>
                 ))}
-              </div>
+              </ol>
             </div>
           </div>
         </div>
