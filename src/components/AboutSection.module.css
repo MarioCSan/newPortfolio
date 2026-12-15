@@ -20,6 +20,8 @@
   height: 300px;
   border-radius: 24px;
   overflow: hidden;
+  /* Transparent cut-out photo: the backdrop follows the active theme */
+  background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
 }
@@ -86,6 +88,9 @@ html[data-theme="dark"] .profileImageWrapper:hover {
 }
 
 .valuesList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 2rem;
@@ -96,12 +101,12 @@ html[data-theme="dark"] .profileImageWrapper:hover {
   gap: 1rem;
 }
 
-.valueDot {
-  width: 8px;
-  height: 8px;
-  background-color: #0066CC;
-  border-radius: 50%;
-  margin-top: 0.4rem;
+.stepNumber {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0078D4;
+  line-height: 1.6;
   flex-shrink: 0;
 }
 

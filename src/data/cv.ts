@@ -40,6 +40,10 @@ export const cv: CVData = {
     {
       category: 'DevOps & Tools',
       items: ['CI/CD', 'Git', 'Azure DevOps']
+    },
+    {
+      category: 'AI-Assisted Development',
+      items: ['Claude Code', 'Claude Cowork', 'Codex', 'AI Agents', 'Rapid Prototyping']
     }
   ],
   experience: [
