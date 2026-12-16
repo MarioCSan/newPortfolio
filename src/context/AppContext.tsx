@@ -20,8 +20,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const [theme, setTheme] = useState<Theme>(() => {
     const saved = localStorage.getItem('theme')
-    if (saved) return saved as Theme
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    if (saved === 'light' || saved === 'dark') return saved
+    return 'dark'
   })
 
   useEffect(() => {

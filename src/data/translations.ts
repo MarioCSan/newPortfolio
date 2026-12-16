@@ -23,7 +23,7 @@ export const translations = {
     about: {
       title: "Sobre mí",
       subtitle: "Product Engineer · Backend .NET & Azure",
-      bio: "Empecé como desarrollador backend con curiosidad por entender cómo funcionaba todo. Con los años he aprendido que el código es solo la mitad del trabajo: la otra mitad es entender qué problema resolvemos y para quién.\n\nHe trabajado codo con codo con áreas de negocio para convertir sus necesidades en funcionalidades, he construido cuadros de mando para que los equipos decidan con datos y he diseñado buscadores y APIs que usan equipos de negocio cada día. Me gusta llevar una idea de principio a fin: entender al usuario, prototipar, ponerlo en producción y comprobar si de verdad ha servido.\n\nMi base es el backend con .NET y Azure, y eso me da algo que muchos perfiles de producto no tienen: saber qué decisiones técnicas permiten crecer sin reescribir. Además, trabajo a diario con agentes de IA como Claude Code y Codex: con ellos genero prototipos y aplicaciones en días, dedico menos tiempo a teclear y más a decidir qué merece la pena construir y a revisar que lo construido sea sólido.",
+      bio: "Construyo soluciones tecnológicas que conectan las necesidades de negocio con la ingeniería de software.\n\nEspecializado en .NET y Azure, combino desarrollo backend, visión de producto e inteligencia artificial para transformar ideas en soluciones útiles, escalables y listas para producción.\n\nMe interesa todo el ciclo de producto: desde entender el problema hasta construir, desplegar y validar la solución.",
       howIWork: "Cómo trabajo",
       steps: [
         { title: "Entender el problema", description: "Antes de escribir código hablo con quien lo va a usar. Una buena pregunta ahorra semanas de desarrollo." },
@@ -207,7 +207,7 @@ export const translations = {
     about: {
       title: "About Me",
       subtitle: "Product Engineer · Backend .NET & Azure",
-      bio: "I started as a backend developer, curious to understand how everything worked. Over the years I've learned that code is only half the job: the other half is understanding which problem we're solving and for whom.\n\nI've worked side by side with business teams to turn their needs into features, built dashboards so teams can decide with data, and designed search engines and APIs that business teams use every day. I like taking an idea from start to finish: understanding the user, prototyping, shipping it to production and checking whether it actually helped.\n\nMy foundation is backend with .NET and Azure, which gives me something many product profiles lack: knowing which technical decisions let a product grow without a rewrite. I also work daily with AI agents such as Claude Code and Codex: with them I build prototypes and applications in days, spend less time typing and more time deciding what is worth building and checking that what gets built is solid.",
+      bio: "I build technology solutions that bridge business needs and software engineering.\n\nSpecializing in .NET and Azure, I combine backend development, product thinking, and AI to turn ideas into useful, scalable, production-ready solutions.\n\nI'm interested in the entire product lifecycle, from understanding the problem to building, deploying, and validating the solution.",
       howIWork: "How I work",
       steps: [
         { title: "Understand the problem", description: "Before writing code, I talk to the people who will use it. A good question saves weeks of development." },
