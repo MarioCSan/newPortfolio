@@ -23,6 +23,16 @@ html[data-theme="dark"] .header {
 
 .logo {
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.logo svg {
+  display: block;
+  flex-shrink: 0;
 }
 
 .logo h3 {

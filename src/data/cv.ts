@@ -51,7 +51,7 @@ export const cv: CVData = {
       title: 'Senior Backend developer',
       company: 'CEF.-UDIMA',
       period: '2026 - Present',
-      description: 'Led development of microservices architecture handling 10M+ daily requests. Optimized database queries reducing latency by 60%. Mentored 5 junior engineers.'
+      description: 'Led development of a microservices architecture. Optimized database queries. Mentored 5 junior engineers.'
     },
     {
       title: 'Junior backend developer',

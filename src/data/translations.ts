@@ -11,14 +11,19 @@ export const translations = {
       experience: 'Experiencia',
       contact: 'Contacto'
     },
+    meta: {
+      title: "Mario Canales · Product Engineer · Backend .NET & Azure"
+    },
     hero: {
-      headline: "Construyo productos de punta a punta.",
-      subtitle: "Product Engineer con base backend en .NET y Azure. Uso agentes de IA para pasar de una idea a un producto en producción, y mido si funciona.",
+      headline: "Product Engineer · Backend .NET & Azure",
+      subtitle: "Conecto sistemas y convierto necesidades de negocio en mejoras medibles. Uso Claude Code para investigar fallos y reviso los cambios antes de integrarlos.",
       cta: "Contáctame",
       github: "GitHub →",
       yearsExp: "Años construyendo software",
-      dailyRequests: "Peticiones diarias en producción",
-      latencyCut: "Latencia tras optimizar consultas"
+      searchTimeValue: "−12,28 %",
+      searchTime: "Tiempo de búsqueda en CEF.-UDIMA",
+      reportTimeValue: "−9,62 %",
+      reportTime: "Tiempo de generación de informes"
     },
     about: {
       title: "Sobre mí",
@@ -92,8 +97,9 @@ export const translations = {
           title: 'Senior Backend Engineer',
           company: 'CEF.-UDIMA',
           period: 'Enero 2026 - Septiembre 2026',
-          description: "- Liderazgo técnico de un equipo en la migración de un aplicativo hacia una arquitectura limpia y microservicios, soportando más de 10M de peticiones diarias.\
-                        - Optimización de consultas en bases de datos que redujo la latencia en un 60% y aplicación de principios SOLID para eliminar deuda técnica.\
+          description: "- Liderazgo técnico de un equipo en la migración de un aplicativo hacia una arquitectura limpia y microservicios.\
+                        - Optimización de consultas en bases de datos y aplicación de principios SOLID para eliminar deuda técnica.\
+                        - Mejoras que redujeron hasta un 12,28 % el tiempo de búsqueda y un 9,62 % el de generación de informes.\
                         - Diseño de Pipelines CI/CD para despliegue continuo y mentoría de 5 ingenieros junior en buenas prácticas y SCRUM."
         },
         {
@@ -106,7 +112,7 @@ export const translations = {
         {
           title: 'Junior .NET and SQL Server Developer',
           company: 'Pepper Asset Services',
-          period: 'Febrero 2022 - Febrero 2024',
+          period: 'Febrero 2022 - Enero 2024',
           description: "- Desarrollo de APIs REST en ASP.NET Core y resolución de incidencias críticas optimizando procedimientos en SQL Server.\
                         - Creación de cuadros de mando en tiempo real utilizando React.\
                         - Comunicación del estado de evolutivos e incidencias a stakeholders de negocio."
@@ -195,14 +201,19 @@ export const translations = {
       experience: 'Experience',
       contact: 'Contact'
     },
+    meta: {
+      title: "Mario Canales · Product Engineer · Backend .NET & Azure"
+    },
     hero: {
-      headline: "I build products end to end.",
-      subtitle: "Product Engineer with a backend foundation in .NET and Azure. I use AI agents to go from an idea to a product in production, and I measure whether it works.",
+      headline: "Product Engineer · Backend .NET & Azure",
+      subtitle: "I connect systems and turn business needs into measurable improvements. I use Claude Code to investigate bugs, and I review the changes before merging them.",
       cta: "Get in Touch",
       github: "GitHub →",
       yearsExp: "Years building software",
-      dailyRequests: "Daily requests in production",
-      latencyCut: "Latency cut by query tuning"
+      searchTimeValue: "−12.28%",
+      searchTime: "Search time at CEF.-UDIMA",
+      reportTimeValue: "−9.62%",
+      reportTime: "Report generation time"
     },
     about: {
       title: "About Me",
@@ -276,8 +287,9 @@ export const translations = {
     title: 'Senior Backend Engineer',
     company: 'CEF.-UDIMA',
     period: 'January 2026 - September 2026',
-    description: `- Technical leadership of a team migrating an application to clean architecture and microservices, handling over 10M daily requests.
-                  - Optimized database queries, reducing latency by 60%, and applied SOLID principles to eliminate technical debt.
+    description: `- Technical leadership of a team migrating an application to clean architecture and microservices.
+                  - Optimized database queries and applied SOLID principles to eliminate technical debt.
+                  - Delivered improvements that cut search time by up to 12.28% and report generation time by 9.62%.
                   - Designed CI/CD pipelines for continuous deployment and mentored 5 junior engineers in best practices and SCRUM.`
   },
   {
@@ -290,7 +302,7 @@ export const translations = {
   {
     title: 'Junior .NET and SQL Server Developer',
     company: 'Pepper Asset Services',
-    period: 'February 2022 - February 2024',
+    period: 'February 2022 - January 2024',
     description: `- Developed REST APIs in ASP.NET Core and resolved critical incidents by optimizing SQL Server procedures.
                   - Created real-time dashboards using React.
                   - Communicated project status and incident updates to business stakeholders.`
