@@ -34,14 +34,14 @@ export function Hero() {
           </div>
           <div className={styles.card}>
             <div className={styles.stat}>
-              <span className={styles.value}>10M+</span>
-              <span className={styles.label}>{t.hero.dailyRequests}</span>
+              <span className={styles.value}>{t.hero.searchTimeValue}</span>
+              <span className={styles.label}>{t.hero.searchTime}</span>
             </div>
           </div>
           <div className={styles.card}>
             <div className={styles.stat}>
-              <span className={styles.value}>−60%</span>
-              <span className={styles.label}>{t.hero.latencyCut}</span>
+              <span className={styles.value}>{t.hero.reportTimeValue}</span>
+              <span className={styles.label}>{t.hero.reportTime}</span>
             </div>
           </div>
         </div>

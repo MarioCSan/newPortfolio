@@ -1,5 +1,6 @@
-import { HelmetProvider } from 'react-helmet-async'
-import { AppProvider } from './context/AppContext'
+import { Helmet, HelmetProvider } from 'react-helmet-async'
+import { AppProvider, useAppContext } from './context/AppContext'
+import { useTranslation } from './hooks/useTranslation'
 import { SynthProvider } from './context/SynthContext'
 import { BarbieProvider } from './context/BarbieContext'
 import { ObiProvider } from './context/ObiContext'
@@ -17,14 +18,20 @@ import './styles/globals.css'
 import './styles/themes.css'
 
 function AppContent() {
+  const { language } = useAppContext()
+  const t = useTranslation()
+
   return (
     <div className="app">
+      <Helmet htmlAttributes={{ lang: language }}>
+        <title>{t.meta.title}</title>
+      </Helmet>
       <Header />
       <main>
         <Hero />
         <AboutSection />
-        <ProjectsSection />
         <CorporateProjectsSection />
+        <ProjectsSection />
         <SkillsSection />
         <CertificatesSection />
         <ExperienceSection />
